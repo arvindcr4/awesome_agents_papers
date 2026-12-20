@@ -84,6 +84,7 @@ slides/                  # 92 presentation decks (504 MB)
 | [HippoRAG: Neurobiologically Inspired Long-Term Memory](reinforcement_learning_papers/09_agentic_rl/HippoRAG_Neurobiologically_Inspired_Long-Term_Memory.pdf) | [HippoRAG NeurIPS](slides/HippoRAG_NeurIPS_Slides.pdf) | [GitHub](https://github.com/OSU-NLP-Group/HippoRAG) | [🎨](diagrams/downloaded_images/memory-rag_HippoRAG.png) [🖼️](media/memory-rag/HippoRAG_Neurobiologically_Inspired_Long-Term_Memory/README.md) |
 | [Is Your LLM Secretly a World Model of the Internet](reinforcement_learning_papers/09_agentic_rl/Is_Your_LLM_Secretly_a_World_Model_of_the_Internet.pdf) | - | [GitHub](https://github.com/OSU-NLP-Group/WebDreamer) | [🖼️](media/memory-rag/Is_Your_LLM_Secretly_a_World_Model_of_the_Internet/README.md) |
 | [Tree Search for Language Model Agents](reinforcement_learning_papers/09_agentic_rl/Tree_Search_for_Language_Model_Agents.pdf) | - | [GitHub](https://github.com/kohjingyu/search-agents) | [🖼️](media/planning/Tree_Search_for_Language_Model_Agents/README.md) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ## Agent Frameworks
 
